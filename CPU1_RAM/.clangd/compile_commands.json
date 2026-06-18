@@ -1,0 +1,12 @@
+[
+   {
+      "directory" : "C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/device\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/device/include\" -I\"C:/ti/C2000Ware_26_00_00_00/driverlib/f2837xd/driverlib\" -I\"C:/ti/ccs2051/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/src\" -DCPU1 -DDEBUG -D_LAUNCHXL_F28379D -D_DUAL_CORE_ -DF2837XD_DEVICE -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM/syscfg\" -DF2837xD=1 -xc",
+      "file"      : "C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM/syscfg/board.c"
+   },
+   {
+      "directory" : "C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/device\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/device/include\" -I\"C:/ti/C2000Ware_26_00_00_00/driverlib/f2837xd/driverlib\" -I\"C:/ti/ccs2051/ccs/tools/compiler/ti-cgt-c2000_25.11.0.LTS/include\" -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/src\" -DCPU1 -DDEBUG -D_LAUNCHXL_F28379D -D_DUAL_CORE_ -DF2837XD_DEVICE -I\"C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM/syscfg\" -DF2837xD=1 -xc",
+      "file"      : "C:/Users/anonm/OneDrive/Documents/Master_embedded_files/cla_example-main/cla_example-main/CPU1_RAM/syscfg/c2000ware_libraries.c"
+   }
+]
